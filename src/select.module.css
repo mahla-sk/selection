@@ -1,0 +1,87 @@
+.container {
+  position: relative;
+  width: 20em;
+  min-height: 1.5em;
+  border: 0.05em solid #777;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.5em;
+  border-radius: 0.25em;
+  outline: none;
+}
+.container:focus {
+  border-color: hsl(200, 100%, 50%);
+}
+.value {
+  flex-grow: 1;
+}
+.clear-btn {
+  background: none;
+  color: #777;
+  border: none;
+  cursor: pointer;
+  font-size: 1em;
+  padding: 0;
+  outline: none;
+}
+.clear-btn:focus,
+.clear-btn:hover {
+  color: #333;
+}
+
+.divider {
+  background-color: #777;
+  align-self: stretch;
+  width: 0.05em;
+}
+.caret {
+  translate: 0 25%;
+  border: 0.25em solid transparent;
+  border-top-color: #777;
+}
+.options {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 15em;
+  overflow-y: auto;
+  border: 0.05em solid #777;
+  border-radius: 0.25em;
+  width: 100%;
+  left: 0;
+  top: calc(100% + 0.25em);
+  background-color: white;
+  position: absolute;
+  z-index: 100;
+  display: none;
+}
+.options.show {
+  display: block;
+}
+.option {
+  padding: 0.25em 0.5em;
+  cursor: pointer;
+}
+
+.option.selected {
+  background-color: hsl(200, 100%, 50%);
+}
+.option.highlighted {
+  background-color: hsl(200, 100%, 70%);
+  color: white;
+}
+.value {
+  flex-grow: 1;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.option-badge {
+  background-color: hsl(200, 100%, 90%);
+  border-radius: 0.25rem;
+  padding: 0.125rem 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
